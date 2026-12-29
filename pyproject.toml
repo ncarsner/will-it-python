@@ -79,10 +79,6 @@ show_error_codes = true
 module = ["dash.*", "plotly.*"]
 ignore_missing_imports = true
 
-[[tool.mypy.overrides]]
-module = ["will_it_python.police_lights"]
-ignore_errors = true
-
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = ["-v", "--strict-markers", "--tb=short"]
@@ -90,7 +86,6 @@ addopts = ["-v", "--strict-markers", "--tb=short"]
 [tool.coverage.run]
 source = ["src"]
 branch = true
-omit = ["src/will_it_python/police_lights.py"]
 
 [tool.coverage.report]
 show_missing = true
